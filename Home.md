@@ -1,0 +1,1 @@
+![image](https://github.com/blik77/avrora/assets/102963077/52351542-d5b4-40f8-a857-d5f15af4644f)
